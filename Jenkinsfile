@@ -9,7 +9,7 @@ pipeline {
     environment {
 
 
-        IMAGE_REPO = 'YOUR_DOCKERHUB_USERNAME/shopsphere'
+        IMAGE_REPO = 'kkumar0110/shopsphere'
 
 
         CONTAINER_NAME = 'shopsphere-web'
